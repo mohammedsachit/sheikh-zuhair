@@ -1,0 +1,9 @@
+# اكتب كل حلقة في سطر بهذا الشكل:  اسم الدرس | عنوان الحلقة | الرابط
+# مثال (احذف علامة # من أوله لتفعيله):
+# amin-allah | الحلقة الأولى | https://youtu.be/XXXXXXXXXXX
+#
+# أسماء الدروس:
+# amin-allah خطبة khutba-zahra ashura abu-alfadl kisa jamia manazil onwan-basri abu-hamza
+# quran-discourse anwar-nabi mabath ghadir zahra-fadaa umm-banin hasan-camps hussain-tawil zaynab
+# sajjad-dua sadiq kazim jawad imam-existential awareness-society sadr founding-texts yasin
+# blessed-months identity-crisis inherited-awareness dua-effect
